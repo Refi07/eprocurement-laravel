@@ -34,7 +34,7 @@ Aplikasi web pengelolaan pengadaan barang dan jasa perusahaan berbasis **Procure
 
 1. **Clone repositori ini:**
 
-       git clone [https://github.com/bintang-utara-mulia/eprocurement-frontend.git](https://github.com/bintang-utara-mulia/eprocurement-frontend.git)
+       git clone https://github.com/bintang-utara-mulia/eprocurement-frontend.git
        cd eprocurement-frontend
 
 2. **Install dependensi PHP & Frontend:**
@@ -65,7 +65,7 @@ Aplikasi web pengelolaan pengadaan barang dan jasa perusahaan berbasis **Procure
 
        php artisan serve
 
-   Buka browser dan akses `[http://127.0.0.1:8000](http://127.0.0.1:8000)`.
+   Buka browser dan akses `http://127.0.0.1:8000`.
 
 ---
 
@@ -74,11 +74,14 @@ Aplikasi web pengelolaan pengadaan barang dan jasa perusahaan berbasis **Procure
 ### 1. Dashboard Pengadaan
 ![Dashboard E-Procurement](docs/dashboard.png)
 
-### 2. Data Master Barang & Departemen
-![Data Master Items](docs/master-items.png)
+### 2. Data Master Item (Barang)
+![Data Master Item](docs/master-items.png)
 
-### 3. Alur Pengajuan PR & Approval
-![Purchase Requisition](docs/pr-approval.png)
+### 3. Data Master Departemen
+![Data Master Departemen](docs/master-departemen.png)
+
+### 4. Halaman Buat & Publikasi RFQ
+![Buat dan Publikasi RFQ](docs/buat-rfq.png)
 
 ---
 
@@ -86,7 +89,7 @@ Aplikasi web pengelolaan pengadaan barang dan jasa perusahaan berbasis **Procure
 
 | No | Nama Anggota | Peran / Kontribusi |
 | :--- | :--- | :--- |
-| 1 | **Refi Dwi Tasari** | Frontend Developer |
+| 1 | **Refi** | Frontend Developer |
 | 2 | **Bara** | UI Designer |
 | 3 | **Indah** | Backend Developer |
 | 4 | **Wildan** | Technical Writer |
